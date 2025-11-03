@@ -1,0 +1,84 @@
+# depslib dependency file v1.0
+1553734348 source:d:\_cursos\_edav 2019\cuadtree regiones\resource.rc
+	<windows.h>
+	<commctrl.h>
+	<richedit.h>
+	"resource.h"
+
+1514140582 d:\_cursos\_edav 2019\cuadtree regiones\resource.h
+
+1553767442 source:d:\_cursos\_edav 2019\cuadtree regiones\main.cpp
+	<windows.h>
+	<windowsx.h>
+	<commctrl.h>
+	<stdio.h>
+	"resource.h"
+
+1553767444 source:d:\yosef\unap\epis\2020 ii\edav\cuadtree regiones\main.cpp
+	<windows.h>
+	<windowsx.h>
+	<commctrl.h>
+	<stdio.h>
+	"resource.h"
+
+1514140582 d:\yosef\unap\epis\2020 ii\edav\cuadtree regiones\resource.h
+
+1553734350 source:d:\yosef\unap\epis\2020 ii\edav\cuadtree regiones\resource.rc
+	<windows.h>
+	<commctrl.h>
+	<richedit.h>
+	"resource.h"
+
+1553767444 source:d:\d\yo\yosef\unap\epis\2020 ii\edav\cuadtree regiones\main.cpp
+	<windows.h>
+	<windowsx.h>
+	<commctrl.h>
+	<stdio.h>
+	"resource.h"
+
+1514140582 d:\d\yo\yosef\unap\epis\2020 ii\edav\cuadtree regiones\resource.h
+
+1553734350 source:d:\d\yo\yosef\unap\epis\2020 ii\edav\cuadtree regiones\resource.rc
+	<windows.h>
+	<commctrl.h>
+	<richedit.h>
+	"resource.h"
+
+1762128887 source:d:\epis\eda\cuadtree regiones\main.cpp
+	<windows.h>
+	<windowsx.h>
+	<commctrl.h>
+	<commdlg.h>
+	<gdiplus.h>
+	<stdio.h>
+	<stdint.h>
+	<math.h>
+	<string>
+	"resource.h"
+
+1762128899 d:\epis\eda\cuadtree regiones\resource.h
+
+1762128907 source:d:\epis\eda\cuadtree regiones\resource.rc
+	<windows.h>
+	<commctrl.h>
+	"resource.h"
+
+1762128887 source:d:\sexto semestre\estructuras avanzadas\cuadtree regiones\main.cpp
+	<windows.h>
+	<windowsx.h>
+	<commctrl.h>
+	<commdlg.h>
+	<gdiplus.h>
+	<stdio.h>
+	<stdint.h>
+	<math.h>
+	<string>
+	"resource.h"
+
+1762128899 d:\sexto semestre\estructuras avanzadas\cuadtree regiones\resource.h
+
+1762128907 source:d:\sexto semestre\estructuras avanzadas\cuadtree regiones\resource.rc
+	<windows.h>
+	<commctrl.h>
+	"resource.h"
+

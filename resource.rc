@@ -1,0 +1,33 @@
+#include <windows.h>
+#include <commctrl.h>
+#include "resource.h"
+
+LANGUAGE 0, SUBLANG_NEUTRAL
+
+// Diálogo principal: dos grids 320x320 (izq/der) y controles abajo
+DLG_MAIN DIALOG 0, 0, 690, 420
+STYLE DS_3DLOOK | DS_CENTER | DS_MODALFRAME | DS_SHELLFONT | WS_CAPTION | WS_VISIBLE | WS_POPUP | WS_SYSMENU
+CAPTION "QuadTree: Cargar, Comprimir, Guardar PNG"
+FONT 8, "Ms Shell Dlg"
+BEGIN
+    // Botones
+    PUSHBUTTON  "Cargar Imagen",      IDC_LOADIMG,   10,  360,  90,  20
+    PUSHBUTTON  "Construir/Comparar", IDC_BUILD,     105, 360,  110, 20
+    PUSHBUTTON  "Guardar Árbol",      IDC_SAVETREE,  220, 360,  90,  20
+    PUSHBUTTON  "Cargar Árbol",       IDC_LOADTREE,  315, 360,  90,  20
+    PUSHBUTTON  "Guardar PNG",        IDC_SAVEPNG,   410, 360,  90,  20
+
+    // Parámetros
+    LTEXT       "TH_VAR:",            IDC_STATIC,    510, 346,  34,  10
+    EDITTEXT    IDC_THVAR,                          550, 344,  40,  14, ES_AUTOHSCROLL
+
+    LTEXT       "N:",                 IDC_STATIC,    600, 346,  12,  10
+    EDITTEXT    IDC_NVAL,                           615, 344,  30,  14, ES_AUTOHSCROLL
+
+    // Métricas
+    LTEXT       "Métricas:",          IDC_STATIC,    510, 366,  40,  10
+    EDITTEXT    IDC_METRICS,                         550, 362,  130, 40, ES_READONLY | ES_MULTILINE | ES_AUTOVSCROLL | WS_VSCROLL
+END
+
+// (opcional) Manifiesto si ya lo usabas
+// 1 RT_MANIFEST ".\\manifest.xml"
